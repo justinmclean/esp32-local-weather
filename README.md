@@ -58,8 +58,6 @@ cd firmware
 pio run -t upload
 ```
 
-It is built to fit a 1.375 MB [Launcher](https://github.com/bmorcelli/Launcher) slot, and the build fails if it doesn't.
-
 ## Credits
 
 - Weather data: [Bureau of Meteorology](https://www.bom.gov.au), for personal use.
